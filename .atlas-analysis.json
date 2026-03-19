@@ -1,0 +1,73 @@
+{
+  "projectType": "frontend",
+  "projectName": "Color Me",
+  "projectDescription": "Browser extension that lets you customize the color of the browser and mess around with color theory",
+  "theme": "mint",
+  "primaryColor": "#0665fc",
+  "lightColor": "#7cb4fc",
+  "darkColor": "#04a4ec",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "installation"
+            ]
+          },
+          {
+            "group": "Features",
+            "pages": [
+              "features/color-wheel",
+              "features/day-night-mode",
+              "features/saved-colors",
+              "features/auto-contrast"
+            ]
+          },
+          {
+            "group": "Technical Overview",
+            "pages": [
+              "architecture",
+              "components"
+            ]
+          },
+          {
+            "group": "Development",
+            "pages": [
+              "development/building",
+              "development/workflow",
+              "development/browser-support"
+            ]
+          },
+          {
+            "group": "API Reference",
+            "pages": [
+              "api/overview",
+              "api/browser-theme-api",
+              "api/storage-api",
+              "api/message-passing"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Interactive color wheel for browser UI customization",
+    "Day/night mode support",
+    "Save and reuse favorite colors",
+    "Automatic color contrast adjustment",
+    "Storage persistence for settings"
+  ],
+  "publicApiSurface": [
+    "browser.theme.update()",
+    "browser.storage.sync/local",
+    "runtime.onMessage listener",
+    "popup/Popup component",
+    "content scripts",
+    "background service worker"
+  ]
+}
